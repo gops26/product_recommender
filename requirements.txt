@@ -1,0 +1,4 @@
+langchain
+langchain_ollama
+gradio
+langchain_chroma
